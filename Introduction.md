@@ -15,3 +15,9 @@ This factors out networking, firewalls, related security, etc.
 
 NaaS can include flexible and extended Virtual Private Network (VPN), bandwidth on demand, custom
 routing, multicast protocols, security firewall, intrusion detection
+
+• NAT function: Network Address Translation Node
+• Routing function: Route forwarding node based on content keyword/DHT/Router table
+• Storage function: A node with saved content, which can provide contents based on retrieval request
+from other nodes within the network
+• Security function: Performs firewall function and enacts security domain
