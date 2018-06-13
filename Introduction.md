@@ -14,7 +14,10 @@ This factors out networking, firewalls, related security, etc.
 
 
 NaaS can include flexible and extended Virtual Private Network (VPN), bandwidth on demand, custom
-routing, multicast protocols, security firewall, intrusion detection
+routing, multicast protocols, security firewall, intrusion detection and prevention, Wide Area Network
+(WAN), content addressing and filtering, and antivirus.
+
+# Different Network Node Functions in QLC Chain
 
 • NAT function: Network Address Translation Node
 
