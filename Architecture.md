@@ -29,3 +29,5 @@ acceptable tradeoff.
 * Efficient Balance Lookups: The absence of account balance in the current design also occupies long
 I/O operations. With the implementation of Universal Blocks, we can know the balance simply by
 looking at one block, instead of searching down the chain for the last SEND Block.
+
+![](https://github.com/qlcchain/YellowPaper/blob/master/Illustrations/UniversalBlock-BlockLattice.png?raw=true)
