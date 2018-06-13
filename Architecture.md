@@ -30,4 +30,17 @@ acceptable tradeoff.
 I/O operations. With the implementation of Universal Blocks, we can know the balance simply by
 looking at one block, instead of searching down the chain for the last SEND Block.
 
+The following illustrates the structure of a Universal Block:
 ![](https://github.com/qlcchain/YellowPaper/blob/master/Illustrations/UniversalBlock-BlockLattice.png?raw=true)
+
+Compared with the traditional blockchain architecture used by Bitcoin and Ethereum, Block Lattice
+delivers almost instantaneous transaction speed and unlimited scalability on low-power consuming
+hardware, which is highly suitable for network transmission. Block Lattice technology has proven to be
+stable in its more than two-year operational history. With peak transaction speeds of 7000 TPS and more
+than 500,000 users on more than 700 consensus nodes, this technology has outperformed most known
+blockchain technologies.
+
+QLC Chain further advanced the structure by introducing multidimensional Block Lattice to support the
+Smart Contract and new consensus algorithm especially for network transmission services. QLC Chain
+team continues the development and aims to build one of highest performing network protocols for the
+future.
